@@ -1015,7 +1015,7 @@ namespace PicoShot.Localization.Editor.Tabs
 
                 var foldRect = new Rect(headerRect.x + 4f, headerRect.y, Mathf.Max(0f, upRect.x - headerRect.x - 8f), headerRect.height);
                 string title = expanded || sourceText.Length == 0 ? $"Element {i}" : $"Element {i}   \"{sourceText.Replace('\n', ' ')}\"";
-                bool newExpanded = EditorGUI.Foldout(foldRect, expanded, new GUIContent(title, title), true);
+                bool newExpanded = GUI.Toggle(foldRect, expanded, new GUIContent(title, title), Styles.Foldout);
                 if (newExpanded != expanded)
                 {
                     if (newExpanded) _expandedElements.Add(foldKey);

@@ -39,6 +39,7 @@ namespace PicoShot.Localization.Editor
         private static GUIStyle _warningLabel;
         private static GUIStyle _description;
         private static GUIStyle _centeredTitle;
+        private static GUIStyle _foldout;
         private static Texture2D _badgeTexture;
         private static bool _badgeTextureDark;
 
@@ -170,6 +171,11 @@ namespace PicoShot.Localization.Editor
         public static GUIStyle CenteredTitle => _centeredTitle ??= new GUIStyle(SectionTitle)
         {
             alignment = TextAnchor.MiddleCenter
+        };
+
+        public static GUIStyle Foldout => _foldout ??= new GUIStyle(EditorStyles.foldout)
+        {
+            clipping = TextClipping.Clip
         };
 
         /// <summary>
