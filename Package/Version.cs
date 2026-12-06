@@ -4,7 +4,7 @@ namespace PicoShot.Localization
     {
         public const int Major = 3;
         public const int Minor = 0;
-        public const int Patch = 0;
-        public const string Current = "3.0.0";
+        public const int Patch = 1;
+        public const string Current = "3.0.1";
     }
 }
